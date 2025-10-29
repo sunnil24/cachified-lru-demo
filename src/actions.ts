@@ -1,4 +1,3 @@
-'use server';
 import { LRUCache } from 'lru-cache';
 import { cachified, totalTtl } from '@epic-web/cachified';
 
